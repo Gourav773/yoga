@@ -1,0 +1,65 @@
+:root {
+  --primary: #606C38;
+  --accent: #DDA15E;
+  --bg-light: #FEFAE0;
+  --bg-dark: #283618;
+  --text-dark: #1A1A1A;
+  --text-light: #F5F5F5;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  
+}
+
+
+.dark-mode {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+.class-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  transition: all 0.3s ease;
+}
+
+.booking-card:hover {
+  transform: translateY(-8px);
+  transition: all 0.3s ease;
+}
+
+.parallax-section {
+  /* background-image: url('/images/hero.jpg'); */
+  
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+.gallery-card img {
+  transition: transform 0.4s ease;
+}
+
+.gallery-card img:hover {
+  transform: scale(1.08);
+}
+
+
+.social-icon {
+  color: white;
+  font-size: 20px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: var(--accent);
+  transform: translateY(-5px);
+}
